@@ -39,7 +39,7 @@ Users can create boards, add tasks, update statuses, delete boards/tasks, and dr
 ### 1. Clone the repo
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Shanugoyanka/aragon-kanban-assignment.git
 cd aragon-kanban-assignment
 ```
 
